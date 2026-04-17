@@ -1,0 +1,21 @@
+n_target,m_target,n_actual,m_actual,algorithm,cover_size,ratio_vs_best,runtime_ms,valid,power_law_alpha
+500,2500,500,2500,Greedy Max-Degree,312,1.0,11.96,True,2.6448
+500,2500,500,2500,LP Rounding (Nemhauser-Trotter),318,1.0192,1.17,True,2.6448
+500,2500,500,2500,Weighted 2-Approx (Primal-Dual),382,1.2244,1.2,True,2.6448
+500,2500,500,2500,2-Approximation (Matching),412,1.3205,0.44,True,2.6448
+500,2500,500,2500,Randomized 2-Approx (5 trials),420,1.3462,11.48,True,2.6448
+1000,5000,1000,5000,Greedy Max-Degree,606,1.0,25.56,True,2.701
+1000,5000,1000,5000,LP Rounding (Nemhauser-Trotter),613,1.0116,2.38,True,2.701
+1000,5000,1000,5000,Weighted 2-Approx (Primal-Dual),750,1.2376,2.28,True,2.701
+1000,5000,1000,5000,2-Approximation (Matching),822,1.3564,0.55,True,2.701
+1000,5000,1000,5000,Randomized 2-Approx (5 trials),826,1.363,16.06,True,2.701
+5000,25000,5000,25175,Greedy Max-Degree,2962,1.0,142.37,True,2.7769
+5000,25000,5000,25175,LP Rounding (Nemhauser-Trotter),3032,1.0236,7.93,True,2.7769
+5000,25000,5000,25175,Weighted 2-Approx (Primal-Dual),3673,1.24,12.38,True,2.7769
+5000,25000,5000,25175,2-Approximation (Matching),4030,1.3606,3.08,True,2.7769
+5000,25000,5000,25175,Randomized 2-Approx (5 trials),4126,1.393,99.98,True,2.7769
+10000,50000,10000,50975,Greedy Max-Degree,5947,1.0,391.0,True,2.8098
+10000,50000,10000,50975,LP Rounding (Nemhauser-Trotter),6149,1.034,25.03,True,2.8098
+10000,50000,10000,50975,Weighted 2-Approx (Primal-Dual),7401,1.2445,48.38,True,2.8098
+10000,50000,10000,50975,2-Approximation (Matching),8142,1.3691,6.64,True,2.8098
+10000,50000,10000,50975,Randomized 2-Approx (5 trials),8306,1.3967,447.11,True,2.8098
